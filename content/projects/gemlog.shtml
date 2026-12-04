@@ -12,7 +12,7 @@
 
 <main>
 <h2>📖 Gemlog</h2>
-<p>A gemlog is like a blog that exists not on the Web (http/www), but on a different space called <a href=https://en.wikipedia.org/wiki/Gemini_(protocol)>Geimini</a>. You can access it on the following link: <a href="gemini://francocurotto.com">gemini://francocurotto.com</a>, but you cannot use your standard web browser like Chrome. Yo need a different type of Gemini caoable browser like <a href="https://gmi.skyjake.fi/lagrange/">Lagrange</a>.</p>
+<p>A gemlog is like a blog that exists not on the Web (http/www), but on a different space called <a href=https://en.wikipedia.org/wiki/Gemini_(protocol)>Geimini</a>. You can access it on the following link: <a href="gemini://francocurotto.com">gemini://francocurotto.com</a>, but you cannot use your standard web browser like Chrome. Yo need a different type of Gemini-capable browser like <a href="https://gmi.skyjake.fi/lagrange/">Lagrange</a>.</p>
 
 <p>As to why I decided to use this different, less accesible, space to write posts, I wrote about it on the gemlog, but in short: simplicity. You are free to read them and contact me via email if you want to discuss any of the posts.</p>
 </main>
